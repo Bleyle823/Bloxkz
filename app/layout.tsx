@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Bloxkz",
-  description: "An agent that pays USDC on Arc and files the receipt on Walrus.",
+  description: "A team of agents that pays USDC on Arc and files the receipt on Walrus.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
