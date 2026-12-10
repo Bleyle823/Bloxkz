@@ -29,3 +29,7 @@ Walrus testnet can wipe stored blobs when the network resets. The workflow entry
 ## Demo
 
 See [DEMO.md](DEMO.md). Keep the recording under two minutes.
+
+## Git workflow
+
+Topic branches merge into `develop`, then `develop` merges into `main`. See [.cursor/skills/bloxkz-git-flow/SKILL.md](.cursor/skills/bloxkz-git-flow/SKILL.md).
