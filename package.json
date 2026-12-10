@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start --port 3210",
     "setup:morse": "tsx scripts/setup-morse.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "tsx lib/agents/receipt.test.ts && tsx lib/workspace/plan.test.ts"
   },
   "dependencies": {
     "@arcadiasystems/morse-sdk": "~0.12.0",
